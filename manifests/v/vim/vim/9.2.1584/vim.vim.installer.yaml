@@ -1,0 +1,51 @@
+# Created with WinGet Releaser using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: vim.vim
+PackageVersion: 9.2.1584
+InstallerLocale: en-US
+InstallerType: nullsoft
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Commands:
+- diff
+- evim
+- gview
+- gvim
+- gvimdiff
+- tee
+- view
+- vim
+- vimdiff
+- xxd
+ProductCode: Vim (current user)
+ReleaseDate: 2026-12-24
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/vim/vim-win32-installer/releases/download/v9.2.1584/gvim_9.2.1584_x86_signed.exe
+  InstallerSha256: 10A57CB878B82C2FB0DFC92CDB67315A59E85FCD9E00F9EC13EFABC8BA08B7E1
+  AppsAndFeaturesEntries:
+  - DisplayName: Vim 9.2 (x86) (current user)
+    Publisher: The Vim Project
+    DisplayVersion: 9.2.1584
+    ProductCode: Vim (current user)
+- Architecture: x64
+  InstallerUrl: https://github.com/vim/vim-win32-installer/releases/download/v9.2.1584/gvim_9.2.1584_x64_signed.exe
+  InstallerSha256: 49706CD769EA3B7BEA6DED14DD750B76F57E18723E5F7B2420ED029B3C3ED043
+  AppsAndFeaturesEntries:
+  - DisplayName: Vim 9.2 (x64) (current user)
+    Publisher: The Vim Project
+    DisplayVersion: 9.2.1584
+    ProductCode: Vim (current user)
+- Architecture: arm64
+  InstallerUrl: https://github.com/vim/vim-win32-installer/releases/download/v9.2.1584/gvim_9.2.1584_arm64_signed.exe
+  InstallerSha256: 82FB6C24910BE0AAF8B0B4FBFBF209C7BA7DCEC4CE09903406C292375D11C94F
+  AppsAndFeaturesEntries:
+  - DisplayName: Vim 9.2 (ARM64) (current user)
+    Publisher: The Vim Project
+    DisplayVersion: 9.2.1584
+    ProductCode: Vim (current user)
+ManifestType: installer
+ManifestVersion: 1.28.0
